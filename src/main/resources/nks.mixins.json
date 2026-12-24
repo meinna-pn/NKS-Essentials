@@ -1,0 +1,2 @@
+{"required":true,"package":"de.nks.mixin","compatibilityLevel":"JAVA_21",
+"client":["DropMixin","HeldItemMixin"],"injectors":{"defaultRequire":1}}

@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"nks","version":"1.4.0","name":"NKS Essentials","environment":"client",
+"entrypoints":{"client":["de.nks.NKS"]},"mixins":["nks.mixins.json"],
+"depends":{"fabricloader":">=0.18.4","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}
